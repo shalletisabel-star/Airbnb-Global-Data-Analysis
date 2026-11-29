@@ -31,7 +31,7 @@ The project focuses on understanding listing distribution, guest ratings, proper
 ## Key Performance Indicators
 - Total Listings: 279,712
 - Total Cities: 10
-- Average Rating: 93.51/100
+- Average Rating: 93.52/100
 
 ## Key Findings
 - Paris has the highest number of listings (64,690).
